@@ -1,0 +1,8 @@
+1.) Am citit pdf-urile despre TCP de pe cti.
+2.)M-am uitat peste acele link-uri de pe KB
+3.Am implementat cu ajutorul AI-ului un sistem de comunicatie in inel format din 3 procese P1, P2, P3.Unde P1 initializeaza comunicarea: se conecteaza la P2, trimite mesajul "Hello from P1" si apoi asteapta sa primeasca acelasi mesaj inapoi de la P3, inchizand inelul.
+P2 asteapta un mesaj de la P1, il primeste si il transmite mai departe catre P3.
+P3 asteapta un mesaj de la P2, il primeste si il transmite inapoi catre P1.
+Fiecare proces foloseste un ServerSocket pentru a asculta conexiuni si un Socket pentru a se conecta la rmatorul proces din inel. Comunicarea se realizeaza prin stream-uri de date (DataInputStream si DataOutputStream) pentru transmiterea mesajelor UTF-8.
+Pentru sincronizare, fiecare proces reincearca conexiunea la fiecare secunda pana cand procesul urmator este disponibil.
+4.Am folosit clasele java.io si java.net
